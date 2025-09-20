@@ -1,0 +1,21 @@
+# Core requirements
+flask>=2.3.0
+flask-cors>=4.0.0
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+pillow>=9.0.0
+numpy>=1.24.0
+google-generativeai>=0.3.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pyjwt>=2.8.0
+werkzeug>=2.3.0
+
+# Database drivers for server connections
+pymysql>=1.0.0          # MySQL driver
+psycopg2-binary>=2.9.0  # PostgreSQL driver
+
+# Optional: Additional database drivers
+# mysql-connector-python>=8.0.0  # Alternative MySQL driver
+# asyncpg>=0.28.0                # Async PostgreSQL driver
+# sqlalchemy>=2.0.0              # ORM support

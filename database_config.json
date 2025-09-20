@@ -1,0 +1,43 @@
+{
+  "sqlite": {
+    "type": "sqlite",
+    "database": "parking.db",
+    "description": "Local SQLite database (default)"
+  },
+  "mysql": {
+    "type": "mysql",
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "your_mysql_password",
+    "database": "parking_db",
+    "description": "MySQL server database"
+  },
+  "postgresql": {
+    "type": "postgresql",
+    "host": "localhost",
+    "port": 5432,
+    "user": "postgres",
+    "password": "your_postgres_password",
+    "database": "parking_db",
+    "description": "PostgreSQL server database"
+  },
+  "cloud_mysql": {
+    "type": "mysql",
+    "host": "your-cloud-mysql-host.com",
+    "port": 3306,
+    "user": "your_username",
+    "password": "your_password",
+    "database": "parking_db",
+    "description": "Cloud MySQL database (AWS RDS, Google Cloud SQL, etc.)"
+  },
+  "cloud_postgresql": {
+    "type": "postgresql",
+    "host": "your-cloud-postgres-host.com",
+    "port": 5432,
+    "user": "your_username",
+    "password": "your_password",
+    "database": "parking_db",
+    "description": "Cloud PostgreSQL database (AWS RDS, Google Cloud SQL, etc.)"
+  }
+}
